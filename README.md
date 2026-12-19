@@ -1,6 +1,5 @@
 # Retail Customer Analytics: Churn, Response Targeting and Causal Impact
 
-**All data is synthetic, so results show the method, not real performance.** Every effect in the data was planted by me (seed in the code), which lets each method be checked against a known answer.
 
 | Module | Question | Methods |
 |---|---|---|
