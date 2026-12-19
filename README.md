@@ -1,4 +1,5 @@
-# Retail Customer Analytics: Churn, Response Targeting and Causal Impact
+
+# Customer Analytics & Experimentation: Churn, Response Targeting and Causal Impact
 
 
 | Module | Question | Methods |
