@@ -1,0 +1,8 @@
+{
+  "overall_incremental_pp": 5.213342036266785,
+  "ci": [
+    4.102169203761654,
+    6.324514868771917
+  ],
+  "best_model": "Gradient boosting"
+}

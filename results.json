@@ -1,0 +1,16 @@
+{
+  "n_train": 13193,
+  "n_test": 18307,
+  "churn_train": 0.48897142424012735,
+  "churn_test": 0.4913421095755722,
+  "best_model": "Logistic regression",
+  "calibrated_used": true,
+  "calib": {
+    "Brier raw": 0.23257805280354998,
+    "Brier calibrated": 0.2325770884757917,
+    "ECE raw": 0.02058019025138447,
+    "ECE calibrated": 0.01837116633898716
+  },
+  "precision_top20": 0.690521715378312,
+  "recall_top20": 0.2810450250138966
+}

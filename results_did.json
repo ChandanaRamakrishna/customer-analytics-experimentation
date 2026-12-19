@@ -1,0 +1,20 @@
+{
+  "A": {
+    "true effect": 0.06578311204200518,
+    "naive: treated vs control (post)": 0.1619166666666667,
+    "naive: treated before/after": -0.021041666666666625,
+    "DiD estimate": 0.05000000000000693,
+    "DiD 95% CI": "+0.017 to +0.083",
+    "placebo estimate": -0.011999999999992558,
+    "pre-trend test p": 0.5600968066745726
+  },
+  "B": {
+    "true effect": 0.08012847026108152,
+    "naive: treated vs control (post)": 0.32200000000000006,
+    "naive: treated before/after": 0.06658333333333344,
+    "DiD estimate": 0.1365000000000085,
+    "DiD 95% CI": "+0.103 to +0.170",
+    "placebo estimate": 0.027833333333339608,
+    "pre-trend test p": 0.0031222923500278848
+  }
+}
